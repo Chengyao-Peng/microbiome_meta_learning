@@ -1,0 +1,13 @@
+# torch/torchvision need the extra CUDA wheel index and aren't installable via
+# this file alone; see the install commands in README.md.
+name: stunt
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.8
+  - pip
+  - faiss-gpu
+  - pip:
+      - torchmeta
+      - tensorboardX
